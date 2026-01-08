@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or reference this code, please cite it as below."
+authors:
+  - family-names: "Nakshatra"
+    alias: "naksh00x"
+title: "Specter CRS"
+version: 1.0.0
+date-released: 2026-12-14
+url: "https://github.com/naksh00x/specter-crs"
+
